@@ -1,0 +1,8 @@
+[book]
+title = "AI Agent 学习手册"
+authors = ["zhang17-24"]
+language = "zh"
+
+[output.html]
+git-repository-url = "https://github.com/zhang17-24/agent-book"
+edit-url-template = "https://github.com/zhang17-24/agent-book/edit/main/{path}"
